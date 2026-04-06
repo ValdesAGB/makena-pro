@@ -169,7 +169,7 @@ export const footerContactsElements = [
   {
     id: 'FC-2',
     icone: 'bi bi-envelope-at-fill',
-    initule: '',
+    initule: 'Email',
     title: 'contact@makena.pro',
     href: 'mailto:contact@makena.pro',
   },
